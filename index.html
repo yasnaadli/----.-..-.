@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Ole's Birthday Form</title>
+  <style>
+    body {
+      font-family: "Trebuchet MS", sans-serif;
+      background: linear-gradient(135deg, #4166F5, #27408B);
+      text-align: center;
+      padding: 40px;
+      color: #f0f4ff;
+    }
+    h1 {
+      color: #e6ecff;
+      margin-bottom: 15px;
+      text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+    }
+    p {
+      font-size: 16px;
+      margin-bottom: 25px;
+      color: #d6dfff;
+    }
+    form {
+      background: rgba(255, 255, 255, 0.9);
+      max-width: 550px;
+      margin: auto;
+      padding: 30px;
+      border-radius: 20px;
+      box-shadow: 0 6px 20px rgba(0,0,0,0.35);
+      text-align: left;
+    }
+    label {
+      display: block;
+      margin: 15px 0 5px;
+      font-weight: bold;
+      color: #27408B; /* deep ultramarine */
+    }
+    input, textarea {
+      width: 100%;
+      padding: 10px;
+      border-radius: 10px;
+      border: 1px solid #8fa6ff;
+      font-size: 14px;
+      transition: 0.2s;
+    }
+    input:focus, textarea:focus {
+      border-color: #4166F5;
+      outline: none;
+      box-shadow: 0 0 8px rgba(65,102,245,0.4);
+    }
+    button {
+      display: block;
+      margin: 25px auto 0;
+      padding: 12px 25px;
+      border: none;
+      border-radius: 12px;
+      background: linear-gradient(135deg, #4166F5, #27408B);
+      color: white;
+      font-size: 16px;
+      font-weight: bold;
+      cursor: pointer;
+      transition: 0.2s;
+    }
+    button:hover {
+      transform: scale(1.05);
+      background: linear-gradient(135deg, #27408B, #1b2f70);
+    }
+  </style>
+</head>
+<body>
+  <h1>Ole's Info Form</h1>
+  <p>fill it!!!!</p>
+  
+  <form action="https://formspree.io/f/xyzdandn" method="POST">
+    <label>1. Birth date 𐙚🧸ྀི:</label>
+    <input type="date" name="birthday" required>
+
+
+    <button type="submit">Submit to Ole HQ</button>
+  </form>
+</body>
+</html>
